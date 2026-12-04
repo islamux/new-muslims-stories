@@ -36,3 +36,4 @@ minimumReleaseAgeExclude:
 
 overrides:
   zod: ^4.6.7
+  cross-spawn: '>=7.1.0'
