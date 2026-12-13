@@ -1,6 +1,7 @@
 A. R. Rahman
 Abdal Malik (Régis Fayette-Mikano)
 Abdul Haq
+Abdullah Quilliam
 Abdur-Raheem
 Abdurrahman
 Adam
@@ -8,6 +9,7 @@ Aisha
 Aisha Bhutta
 Akram
 Amin
+Aminah Assilmi
 Andro
 André
 Antonio
@@ -23,6 +25,7 @@ Christian Young Man
 Clarence Seedorf
 César
 Daniel
+Danny Blum
 Dave Chappelle
 David
 Deaf Woman
@@ -56,6 +59,7 @@ Keith Ellison
 Khaled
 Khalid
 Kristiane
+Lady Evelyn Cobbold
 Lauren Booth
 Louis
 Madeline
@@ -99,7 +103,9 @@ Suhaib Webb
 Susan Carland
 Timothy Winter
 Titus Burckhardt
+Umar Mita
 Wayne Parnell
 Yusuf Estes
 Yusuf Islam (Cat Stevens)
 Yvonne Ridley
+Zaid Shakir

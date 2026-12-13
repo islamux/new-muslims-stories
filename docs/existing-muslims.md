@@ -4,12 +4,13 @@ This file is a reference list of every new Muslim currently present in `src/stor
 
 Extracted automatically from the stories' frontmatter (English + Arabic). The (EN) name comes from the English file, the (AR) name from the Arabic file, and the country and previous religion from the English file.
 
-_Total Muslims: 105_ — _Last updated: 2026-12-13_
+_Total Muslims: 111_ — _Last updated: 2026-12-13_
 
 | slug | Name (EN) | Name (AR) | Country | Previous Religion |
 |------|-----------|------------|---------|--------------------|
 | a-r-rahman-story | A. R. Rahman | أي.أر. رحمان | India | Hinduism |
 | abdal-malik-rezeski-story | Abdal Malik (Régis Fayette-Mikano) | عبد الملك (ريجيس فاييت ميكانو) | France | Catholic |
+| abdullah-quilliam-story | Abdullah Quilliam | عبد الله كويليام | United Kingdom | Christianity |
 | abdur-raheem-green-story | Abdur-Raheem | عبد الرحيم | United Kingdom | Buddhism |
 | abdurrahman-al-italian-story | Abdurrahman | عبدالرحمن | Italy | Atheism |
 | adam-story | Adam | آدم | United Kingdom | Christianity |
@@ -17,6 +18,7 @@ _Total Muslims: 105_ — _Last updated: 2026-12-13_
 | akram-story | Akram | أكرم | United Kingdom | Christianity |
 | alexander-russell-webb-story | Muhammad Alexander Russell Webb | محمد ألكسندر راسل ويب | United States | Christianity |
 | amin-story | Amin | أمين | Netherlands | Atheism |
+| aminah-assilmi-story | Aminah Assilmi | أمينة عاصيلمي | United States | Christianity |
 | andre-story | André | أندريه | Brazil | Christianity |
 | andro-story | Andro | أندر |  |  |
 | antonio-story | Antonio | أنطونيو | Spain | None |
@@ -37,6 +39,7 @@ _Total Muslims: 105_ — _Last updated: 2026-12-13_
 | christian-ramadan-fast-story | Christian | مسيحي |  | Christianity |
 | christian-young-man-story | Christian Young Man | الشاب المسيحي |  | Christianity |
 | clarence-seedorf-story | Clarence Seedorf | كلارنس سيدورف | Netherlands |  |
+| danny-blum-story | Danny Blum | داني بلوم | Germany | Christianity |
 | dave-chappelle-story | Dave Chappelle | ديف تشابل | United States | Christianity |
 | david-story | David | ديفيد |  |  |
 | deaf-woman-story | Deaf Woman | المرأة الصماء |  |  |
@@ -44,6 +47,7 @@ _Total Muslims: 105_ — _Last updated: 2026-12-13_
 | elaine-aisyah-story | Elaine | إيلين | Malaysia | Buddhism |
 | eric-abidal-story | Eric Abidal | إريك أبيدال | France | Catholicism |
 | estela-story | Estela | استيلا | Spain | None |
+| evelyn-cobbold-story | Lady Evelyn Cobbold | الليدي إيفلين كوبولد | United Kingdom | Christianity |
 | everlast-story | Everlast | إيفرلاست | United States | Catholicism |
 | franck-ribery-story | Franck Ribéry | فرانك ريبيري | France | None |
 | french-girl-story | French Girl | الفتاة الفرنسية | France |  |
@@ -110,6 +114,8 @@ _Total Muslims: 105_ — _Last updated: 2026-12-13_
 | susan-carland-story | Susan Carland | سوزان كارلاند | Australia | Christianity |
 | timothy-winter-story | Timothy Winter | تيموثي وينتر | United Kingdom | Christianity |
 | titus-burckhardt-story | Titus Burckhardt | تيتوس بوركهاردت | Switzerland | Christianity |
+| umar-mita-story | Umar Mita | عمر ميتا | Japan | Buddhism |
 | wayne-parnell-story | Wayne Parnell | واين بارنيل | South Africa | Christianity |
 | yusuf-islam-story | Yusuf Islam (Cat Stevens) | يوسف إسلام (كات ستيفنز) | United Kingdom |  |
 | yvonne-ridley-story | Yvonne Ridley | إيفون ريدلي | United Kingdom | Christianity |
+| zaid-shakir-story | Zaid Shakir | زيد شاكر | United States | Christianity |
