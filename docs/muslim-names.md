@@ -1,6 +1,5 @@
 A. R. Rahman
 Abdal Malik (Régis Fayette-Mikano)
-Abdal Malik (Régis Fayette-Mikano)
 Abdul Haq
 Abdur-Raheem
 Abdurrahman
@@ -19,7 +18,6 @@ Bjorn Fortuin
 Brazilian Doctor
 Brazilian Military
 Brazilian Taxi Driver
-British Journalist
 Christian
 Christian Young Man
 Clarence Seedorf
@@ -58,6 +56,7 @@ Keith Ellison
 Khaled
 Khalid
 Kristiane
+Lauren Booth
 Louis
 Madeline
 Mahdi

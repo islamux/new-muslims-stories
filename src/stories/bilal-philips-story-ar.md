@@ -4,6 +4,8 @@ author: "الدكتور بلال فيلبس"
 date: "1972-01-01"
 image: "/images/philips.webp"
 language: "ar"
+country: "كندا"
+previousReligion: "المسيحية"
 profilePhoto: "/images/philips.webp"
 ---
 

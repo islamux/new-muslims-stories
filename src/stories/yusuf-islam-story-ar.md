@@ -4,6 +4,7 @@ author: "يوسف إسلام (كات ستيفنز)"
 date: "1977-12-23"
 image: "/images/Yusuf_Islam.webp"
 language: "ar"
+country: "المملكة المتحدة"
 profilePhoto: "/images/Yusuf_Islam.webp"
 ---
 

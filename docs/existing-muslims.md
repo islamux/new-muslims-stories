@@ -4,13 +4,12 @@ This file is a reference list of every new Muslim currently present in `src/stor
 
 Extracted automatically from the stories' frontmatter (English + Arabic). The (EN) name comes from the English file, the (AR) name from the Arabic file, and the country and previous religion from the English file.
 
-_Total Muslims: 106_ — _Last updated: 2026-11-22_
+_Total Muslims: 105_ — _Last updated: 2026-12-13_
 
 | slug | Name (EN) | Name (AR) | Country | Previous Religion |
 |------|-----------|------------|---------|--------------------|
 | a-r-rahman-story | A. R. Rahman | أي.أر. رحمان | India | Hinduism |
 | abdal-malik-rezeski-story | Abdal Malik (Régis Fayette-Mikano) | عبد الملك (ريجيس فاييت ميكانو) | France | Catholic |
-| abdal-malik-strasbourg-story | Abdal Malik (Régis Fayette-Mikano) | عبد الملك (ريجيس فاييت ميكانو) |  |  |
 | abdur-raheem-green-story | Abdur-Raheem | عبد الرحيم | United Kingdom | Buddhism |
 | abdurrahman-al-italian-story | Abdurrahman | عبدالرحمن | Italy | Atheism |
 | adam-story | Adam | آدم | United Kingdom | Christianity |
@@ -25,13 +24,13 @@ _Total Muslims: 106_ — _Last updated: 2026-11-22_
 | asia-story | Aisha | عائشة | Japan |  |
 | asma-story | Asma | أسما | Netherlands | Catholicism |
 | beniamin-story | Abdul Haq | عبد الحق | Sweden | Christianity |
-| bilal-philips-story | Dr. Bilal Philips | الدكتور بلال فيلبس |  |  |
+| bilal-philips-story | Dr. Bilal Philips | الدكتور بلال فيلبس | Canada | Christianity |
 | bilal-story | Bilal | بلال | Belgium | Christianity |
 | bjorn-fortuin-story | Bjorn Fortuin | بيورن فورتوين | South Africa |  |
 | brazilian-doctor-story | Brazilian Doctor | الدكتورة البرازيلية | Brazil |  |
 | brazilian-military-story | Brazilian Military | العسكري البرازيلي | Brazil |  |
 | brazilian-taxi-driver-story | Brazilian Taxi Driver | سائق التاكسي البرازيلي | Brazil |  |
-| british-journalist-story | British Journalist | لورين بوث | United Kingdom |  |
+| british-journalist-story | Lauren Booth | لورين بوث | United Kingdom |  |
 | british-police-officer-story | Daniel | دانيال |  |  |
 | british-young-man-story | Rahim Jung's Mother | والدة رحيم جونغ | United Kingdom | Christianity |
 | charles-eaton-story | Gai Eaton | غاي إيتون | United Kingdom | Agnosticism |
@@ -60,7 +59,7 @@ _Total Muslims: 106_ — _Last updated: 2026-11-22_
 | jeffrey-lang-story | Jeffrey Lang | جيفري لانغ | United States | Atheism |
 | jennifer-harrell-story | Jennifer | جينيفر | United States | Christianity |
 | jermaine-jackson-story | Jermaine Jackson | جيرماين جاكسون | United States | Jehovah's Witness |
-| joram-van-klaveren | Joram Van Klaveren | يورام فان كلافرين |  |  |
+| joram-van-klaveren | Joram Van Klaveren | يورام فان كلافرين | Netherlands |  |
 | julia-story | Julia | جوليا |  |  |
 | kaim-story | Kaim | قيم | Japan | None |
 | kamal-okuda-story | Kamal | كمال | Japan | None (Atheist) |
@@ -112,5 +111,5 @@ _Total Muslims: 106_ — _Last updated: 2026-11-22_
 | timothy-winter-story | Timothy Winter | تيموثي وينتر | United Kingdom | Christianity |
 | titus-burckhardt-story | Titus Burckhardt | تيتوس بوركهاردت | Switzerland | Christianity |
 | wayne-parnell-story | Wayne Parnell | واين بارنيل | South Africa | Christianity |
-| yusuf-islam-story | Yusuf Islam (Cat Stevens) | يوسف إسلام (كات ستيفنز) |  |  |
+| yusuf-islam-story | Yusuf Islam (Cat Stevens) | يوسف إسلام (كات ستيفنز) | United Kingdom |  |
 | yvonne-ridley-story | Yvonne Ridley | إيفون ريدلي | United Kingdom | Christianity |

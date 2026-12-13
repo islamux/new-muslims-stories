@@ -1,9 +1,9 @@
 ---
 title: "The British Journalist Who Traveled to Palestine and Embraced Islam"
-author: "British Journalist"
+author: "Lauren Booth"
 image: "/images/Laurin.webp"
 language: "en"
-firstName: "British Journalist"
+firstName: "Lauren Booth"
 age: null
 country: "United Kingdom"
 previousReligion: null

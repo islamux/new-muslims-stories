@@ -7,23 +7,26 @@
 
 ## Step 0 — Read the current state first (never skip)
 
-1. Read `docs/existing-muslims.md` (the index: slug, EN/AR names, country, previous religion).
+1. Read `docs/existing-muslims.md` (the index: slug, EN/AR names, country, previous religion, and current `_Total Muslims: N_`).
 2. Read `docs/muslim-names.md` (the names-only roster).
 3. Count sanity: every story is an EN + `-ar` pair. One *naming* exception: `joram-van-klaveren.md`
    has no `-story` suffix (its AR pair `joram-van-klaveren-ar.md` exists) — neither file is matched
-   by the `ls` globs below, which therefore show 98/98 plus the joram pair = 99 stories.
-   `ls src/stories/*-story.md | wc -l` must equal `ls src/stories/*-story-ar.md | wc -l`.
+   by the `*-story` globs, so `ls src/stories/*-story.md | wc -l` must equal
+   `ls src/stories/*-story-ar.md | wc -l`, and `total stories = (*-story count) + 1`.
+4. Confirm clean `main` and check open PRs/branches so two content batches do not collide on generated docs.
 
-## Step 1 — Candidate shortlist + duplicate check (no writing yet)
+## Step 1 — Candidate shortlist + 4-surface duplicate check (no writing yet)
 
 Build a comparison table for every candidate and present it to the owner BEFORE writing
 any story:
 
-| Candidate | Country | Previous religion | Sources (URLs) | Public photo? | Verdict vs existing 99 |
+| Candidate | Birth / Alt Names | Country | Previous religion | Sources (URLs) | Public photo + License | Verdict vs existing index |
 
-Duplicate rule (**match by name AND country**): a candidate who shares the name with an
-existing Muslim but differs by country may still be the same person — verify via sources.
-Current contents live in the index (`docs/existing-muslims.md`), so search it first.
+**4-surface duplicate rule (never rely on `docs/muslim-names.md` alone):**
+1. **`docs/existing-muslims.md`** — check `slug`, `Name (EN)`, `Name (AR)`, and `Country`. Treat blank `Country` cells as wildcards; a same-name match in a different country may still be the same person — verify via sources.
+2. **Aliases & birth names** — check birth name, Muslim name, stage/pen name, and transliterations (e.g., Cat Stevens / Yusuf Islam, Mark Hanson / Hamza Yusuf, William Webb / Suhaib Webb, Lauren Booth).
+3. **Full-text grep of `src/stories/`** — run `rg -i "<surname>|<birth-name>" src/stories/` to catch older stories whose slug or `firstName` omits the person's full name.
+4. **In-flight & historical records** — check open PRs/branches and prior drop lists in `todo.md` and `todo-batch-*.md` so previously rejected candidates are not re-proposed.
 
 ## Step 2 — Verify every identity via the web
 
@@ -46,13 +49,16 @@ For each accepted candidate, create jersey files in `src/stories/`:
 - Arabic file is a real translation, not a copy: follow the standards in
   `docs/ar-translation-audit.md` (no Latin/Cyrillic contamination inside Arabic text).
 
-## Step 4 — Images only when a public photo exists
+## Step 4 — Images only when a verifiable, licensable photo exists
 
-- If no verifiable public photo: omit `image` and `profilePhoto` entirely (parser-safe;
-  Batch 2 shipped 5 such stories).
-- If a photo exists: add to `public/images/stories/` as WebP, then run
-  `node scripts/optimize-images.mjs` + `node scripts/update-image-refs.mjs` so frontmatter
-  references stay normalized.
+- If no verifiable public-domain or CC-licensed photo exists: omit `image` and
+  `profilePhoto` entirely (parser-safe; Batch 2 & Batch 3 precedent).
+- If a photo exists: add to `public/images/stories/{slug}.webp`, run
+  `node scripts/optimize-images.mjs` + `node scripts/update-image-refs.mjs`, and remove
+  any intermediate `.jpg`/`.png` source files so the repo keeps WebP only.
+- If the license requires attribution (e.g., CC BY), append a short italic credit line in
+  both EN and AR at the bottom of the story linking source + license and noting any
+  resize/format conversion (Batch 4 precedent: `suhaib-webb-story`, `ingrid-mattson-story`).
 
 ## Step 5 — Pilot first, approval, then the batch
 
@@ -75,30 +81,35 @@ node scripts/regenerate-doc-indexes.mjs
 
 ## Step 7 — Gates (order matters)
 
-1. `pnpm lint` — clean.
-2. `pnpm test` (vitest) — full suite green, including the regen byte-equality tests.
-3. `pnpm build` — zod validation passes for every new file; route count grows by
+1. `node scripts/audit-ar-stories.mjs` — confirm zero CJK/Cyrillic/unintended Latin residue in the new `*-ar.md` files (revert unrelated churn in `docs/ar-translation-audit.md` if only adding a batch).
+2. `pnpm exec tsc --noEmit` — clean.
+3. `pnpm format:check` — clean.
+4. `pnpm lint` — clean (note: `lefthook.yml` enforces `--max-warnings 0` on pre-commit).
+5. `pnpm test` (vitest) — full suite green, including schema, EN/AR pair, duplicate-story, and regen byte-equality tests.
+6. `pnpm build` — zod validation passes for every new file; prerendered route count grows by
    2 per added pair.
 
-## Step 8 — GitHub Flow
+## Step 8 — Branch, Commit & Merge
 
-Fresh branch (lowercase kebab-case, e.g. `content-batch3-stories`) → commit(s) →
-`git push -u origin <branch>` → `gh pr create` → owner reviews/merges (never delete the
-branch, per repo policy).
+- Branch first from `main` before editing (lowercase kebab-case, e.g. `feat/content-batch5-stories`).
+- Use a `lefthook.yml`-compliant conventional commit prefix (e.g. `feat(stories): ...` — `content:` is rejected by the commit-msg hook).
+- Merge with `--no-ff` (or via PR if pushing to origin), **never delete the branch**, and push only when requested.
+- If two content branches ever conflict on `docs/existing-muslims.md` / `docs/muslim-names.md`, follow `docs/superpowers/plans/2026-11-22-safe-merge-pr36.md`: merge `main`, take `--theirs` on both generated docs, then re-run `node scripts/regenerate-doc-indexes.mjs`.
 
 ## Step 9 — Batch bookkeeping (do not skip)
 
 - New batches get their own `todo-batch-N.md` at the repo root (Batch 2 = `todo.md`,
-  done). Copy the checked/unchecked structure from `todo.md`.
-- `todo.md` and `todo2.md` are **historical records — never delete them**.
+  Batch 3 = `todo-batch-3.md`, Batch 4 = `todo-batch-4.md`). Copy the checked/unchecked
+  structure from the latest completed batch file.
+- Previous `todo*.md` files are **historical records — never delete them**.
 - The final batch todo item is always the last unchecked box: run the finish-work flow
   (gates in order, owner confirmation BEFORE merge) and only check it off when shipped.
 
 ## Quality bars (the bar never drops, even "for one story")
 
 1. Identity verifiable in public sources or the candidate is dropped.
-2. No duplicates by name AND country.
-3. EN + AR pair for every story, both schema-valid.
+2. No duplicates across all 4 surfaces (index, aliases/birth names, full-text grep, open PRs/prior drops).
+3. EN + AR pair for every story, both schema-valid and clean of translation contamination.
 4. No hand-edits to the generated docs.
 5. Owner approval after the pilot, before the wave.
-6. Gates green before any PR is opened.
+6. All gates green before merging or opening a PR.

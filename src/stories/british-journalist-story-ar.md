@@ -1,6 +1,6 @@
 ---
 title: "الصحفية البريطانية التي سافرت إلى فلسطين واعتنقت الإسلام"
-author: "الصحفية البريطانية"
+author: "لورين بوث"
 image: "/images/Laurin.webp"
 language: "ar"
 firstName: "لورين بوث"
