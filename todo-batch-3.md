@@ -58,8 +58,8 @@ Batch (after pilot approval):
 
 ## Docs / Verify / Ship
 
-- [x] `node scripts/regenerate-doc-indexes.mjs` run (99 → 104)
-- [ ] `pnpm lint` clean
-- [ ] `pnpm test` green
-- [ ] `pnpm build` passes (zod validates every new file)
-- [ ] Final item: run the finish-work flow — gates in order, owner confirmation BEFORE merge; check off only when shipped
+- [x] `node scripts/regenerate-doc-indexes.mjs` run (99 → 104, then reconciled with Batch 4 to 106 in `413b98e`)
+- [x] `pnpm lint` clean
+- [x] `pnpm test` green
+- [x] `pnpm build` passes (zod validates every new file)
+- [x] Final item: merged PR #36 into `main` (`de4a1ea`, 2026-11-22) via safe-merge plan (`docs/superpowers/plans/2026-11-22-safe-merge-pr36.md`); branch preserved

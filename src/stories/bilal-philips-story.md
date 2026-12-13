@@ -4,6 +4,8 @@ author: "Dr. Bilal Philips"
 date: "1972-01-01"
 image: "/images/philips.webp"
 language: "en"
+country: "Canada"
+previousReligion: "Christianity"
 profilePhoto: "/images/philips.webp"
 ---
 

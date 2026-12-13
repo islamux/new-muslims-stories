@@ -4,6 +4,7 @@ author: "Yusuf Islam (Cat Stevens)"
 date: "1977-12-23"
 image: "/images/Yusuf_Islam.webp"
 language: "en"
+country: "United Kingdom"
 profilePhoto: "/images/Yusuf_Islam.webp"
 ---
 
